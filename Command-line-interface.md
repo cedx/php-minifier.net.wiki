@@ -66,6 +66,13 @@ Belin.PhpMinifier --mode=fast path/to/source/folder
 > The command line defaults to the `safe` mode, but you should really give a try to the `fast` one.  
 > The difference is very noticeable.
 
+### --recursive
+By default, the minifier will process all files with the `.php` extension. If your [PHP](https://www.php.net) scripts use a different file extension, you can specify another extension to process by using the `extension` flag:
+
+```shell
+Belin.PhpMinifier --extension=php8 path/to/source/folder
+```
+
 ### --silent
 By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` flag.
 
