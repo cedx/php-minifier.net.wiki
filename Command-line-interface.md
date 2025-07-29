@@ -14,7 +14,7 @@ Usage:
 
 Arguments:
   <input>   The path to the input file or directory.
-  <output>  The path to the output directory. []
+  <output>  The path to the output directory.
 
 Options:
   -?, -h, --help          Show help and usage information
@@ -67,14 +67,14 @@ Belin.PhpMinifier --mode=fast path/to/source/folder
 > The difference is very noticeable.
 
 ### --recursive
-By default, the minifier will only process files at the root of the input folder. If your [PHP](https://www.php.net) scripts use a different file extension, you can specify another extension to process by using the `recursive` option:
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
 
 ```shell
-Belin.PhpMinifier --extension=php8 path/to/source/folder
+Belin.PhpMinifier --recursive path/to/source/folder
 ```
 
 ### --silent
-By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option.
+By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
 
 ```shell
 Belin.PhpMinifier --silent path/to/source/folder
