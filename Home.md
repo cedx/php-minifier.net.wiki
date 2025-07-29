@@ -13,3 +13,4 @@ For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
 - [Command line interface](Command-line-interface)
+- [Application programming interface](Application-programming-interface)
