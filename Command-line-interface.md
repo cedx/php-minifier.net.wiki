@@ -13,8 +13,8 @@ Usage:
   Belin.PhpMinifier <input> [<output>] [options]
 
 Arguments:
-  <input>   The path to the input directory.
-  <output>  The path to the output directory.
+  <input>   The path to the input file or directory.
+  <output>  The path to the output directory. []
 
 Options:
   -?, -h, --help          Show help and usage information
