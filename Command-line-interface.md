@@ -55,15 +55,15 @@ Belin.PhpMinifier --extension=php8 path/to/source/folder
 ### --mode
 The minifier can work in two manners, which can be selected using the `mode` option:
 
-- the `safe` mode: as its name implies, this mode is very reliable. But it is also very slow as it spawns a new PHP process for every file to be processed. This is the default mode.
-- the `fast` mode: as its name implies, this mode is very fast, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
+- the `Safe` mode: as its name implies, this mode is very reliable. But it is also very slow as it spawns a new PHP process for every file to be processed. This is the default mode.
+- the `Fast` mode: as its name implies, this mode is very fast, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
 
 ```shell
 Belin.PhpMinifier --mode=fast path/to/source/folder
 ```
 
 > [!TIP]
-> The command line defaults to the `safe` mode, but you should really give a try to the `fast` one.  
+> The command line defaults to the `Safe` mode, but you should really give a try to the `Fast` one.  
 > The difference is very noticeable.
 
 ### --recursive
