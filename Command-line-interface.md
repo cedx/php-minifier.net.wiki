@@ -59,7 +59,7 @@ The minifier can work in two manners, which can be selected using the `mode` opt
 - the `Fast` mode: as its name implies, this mode is very fast, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
 
 ```shell
-Belin.PhpMinifier --mode=fast path/to/source/folder
+Belin.PhpMinifier --mode=Fast path/to/source/folder
 ```
 
 > [!TIP]
