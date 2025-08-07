@@ -14,14 +14,14 @@ Usage:
 
 Arguments:
   <input>   The path to the input file or directory.
-  <output>  The path to the output directory.
+  <output>  The path to the output directory. []
 
 Options:
   -?, -h, --help          Show help and usage information
   --version               Show version information
   -b, --binary            The path to the PHP executable. [default: php]
   -e, --extension         The extension of the PHP files to process. [default: php]
-  -m, --mode <fast|safe>  The operation mode of the minifier. [default: safe]
+  -m, --mode <Fast|Safe>  The operation mode of the minifier. [default: Safe]
   -r, --recursive         Whether to process the input directory recursively.
   -s, --silent            Whether to silence the minifier output.
 ```
