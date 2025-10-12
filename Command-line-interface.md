@@ -66,16 +66,16 @@ Belin.PhpMinifier --mode=Fast path/to/source/folder
 > The command line defaults to the `Safe` mode, but you should really give a try to the `Fast` one.  
 > The difference is very noticeable.
 
-### --recursive
-By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
-
-```shell
-Belin.PhpMinifier --recursive path/to/source/folder
-```
-
-### --silent
+### --quiet
 By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
 
 ```shell
-Belin.PhpMinifier --silent path/to/source/folder
+Belin.PhpMinifier --quiet path/to/source/folder
+```
+
+### --recurse
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
+
+```shell
+Belin.PhpMinifier --recurse path/to/source/folder
 ```
