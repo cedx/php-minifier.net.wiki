@@ -64,7 +64,7 @@ Belin.PhpMinifier --mode=Fast path/to/source/folder
 
 > [!TIP]
 > The command line defaults to the `Safe` mode, but you should really give a try to the `Fast` one.  
-> The difference is very noticeable.
+> The difference is very noticeable with large file sets.
 
 ### --quiet
 By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
