@@ -67,14 +67,14 @@ Belin.PhpMinifier --mode=Fast path/to/source/folder
 > The difference is very noticeable with large file sets.
 
 ### --quiet
-By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
+By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `quiet` option:
 
 ```shell
 Belin.PhpMinifier --quiet path/to/source/folder
 ```
 
 ### --recurse
-By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recurse` option:
 
 ```shell
 Belin.PhpMinifier --recurse path/to/source/folder
